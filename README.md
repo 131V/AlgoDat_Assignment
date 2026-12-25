@@ -1,4 +1,4 @@
-# AlgoDat Library (Bayu)
+# Algorithm and Data Structure Library
 
 Implementasi struktur data dan algoritma berbahasa Java untuk mata kuliah **Algoritma dan Struktur Data (AlgoDat)**, dirapikan menjadi satu library modular ber-package tanpa dependency eksternal pada struktur data utamanya.
 
